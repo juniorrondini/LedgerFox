@@ -1,0 +1,6 @@
+*.prg text eol=crlf linguist-language=Visual-FoxPro
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.ico binary
+
