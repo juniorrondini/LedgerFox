@@ -1,6 +1,6 @@
-*.prg text eol=crlf linguist-language=Visual-FoxPro
+*.prg text eol=crlf linguist-language=xBase
 *.md text eol=lf
 *.ps1 text eol=crlf
+tools/generate_assets.ps1 linguist-generated=true
 *.png binary
 *.ico binary
-
